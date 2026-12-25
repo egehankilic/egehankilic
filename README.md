@@ -1,94 +1,51 @@
-<a href="https://www.egehankilic.com/"><img src="assets/egehan-koby-header-v4.png" alt="Egehan Kılıç — Applied AI engineering. Software developer at snacc-it. Co-founder of Koby." width="100%"></a>
+# Egehan Kılıç
 
-I'm a co-founder of **Koby**, where we build an AI product that combines the data and field observations of small and medium-sized businesses to decide which improvements come first. I also build AI systems on the ETHICA project as a software developer at **snacc-it**, and I study computer science at **FH Aachen**.
+Software developer at [snacc-it](https://www.snacc-it.de) and co-founder of Koby.
+I build LLM agents and retrieval systems that have to show their evidence, and the
+tests and CI/CD around them. I study computer science at FH Aachen (GPA 1.3).
 
-**Start here:** [DeepScholar](https://github.com/egehankilic/deepscholar), a research assistant that answers with checkable citations ([screenshots](https://github.com/egehankilic/deepscholar/tree/main/docs/screenshots)), and the [RFM customer segmentation report](https://github.com/egehankilic/rfm-customer-segmentation/blob/main/report.pdf).
-
-**[My Personal Website](https://www.egehankilic.com/) · [LinkedIn](https://www.linkedin.com/in/egehankilic/)**
-
-Email: `egehanantalya@gmail.com` · [Open in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=egehanantalya%40gmail.com)
-
-[Current work](#current-work) · [Projects](#selected-engineering-work) · [Technical focus](#technical-focus) · [Activity](#github-activity) · [Languages](#languages) · [Credentials](#credentials)
+[Website](https://www.egehankilic.com) · [LinkedIn](https://www.linkedin.com/in/egehankilic/) · egehanantalya@gmail.com
 
 ## Current work
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/koby-wordmark-on-dark.svg"><img src="assets/koby-wordmark-on-light.svg" alt="Koby" height="54" align="absmiddle"></picture> · Co-founder
+### Koby · co-founder
 
-Koby combines business data with observations from the field to recommend what a small business should improve first, and explains why. I build the AI side of the product: OpenAI API integrations, model selection and fine-tuning. With coding agents I work in small, checkable steps: I reduce a problem to a test, review every diff, and try the change against missing data and restricted access before it ships.
+Private repo, TypeScript. An AI pipeline that reads a small business's public data and
+returns at most three priorities, each tied to evidence. I architected the AI core and the
+cost controls and lead both.
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/snacc-it-dark.svg"><img src="assets/snacc-it.svg" alt="snacc-it" height="36" align="absmiddle"></picture> · Software Developer
+- 375 merged pull requests in 34 days (22 November to 25 December 2026), 193 of them under
+  my name, many written with coding agents
+- About 2,600 test cases in 240 files, and 7 GitHub Actions workflows. CI runs lint, type
+  checks, tests, a build and a PostgreSQL 16 migration check
+- A merge bot I built that blocks secrets, `.env` files and destructive SQL, and holds pull
+  requests from cloud agents until a person approves them
+- 12 outside services connected, including OpenAI, Google Places, Google Ads, GA4, Meta
+  and TikTok
+- Tokens per analysis cut by 55 to 62% on three real businesses. A repeat analysis with
+  unchanged images costs $0.05 to $0.06
 
-- **ETHICA (AI):** I work on the AI side of Digital Product Passports. RAG systems and a vector database link product-data requirements to the regulatory passages behind them.
-- **ServiceNow:** I turn internal processes such as employee workflows, sickness reporting and travel reimbursement into simple, well-designed applications for everyone in the company.
+[Case study](https://www.egehankilic.com/projects/koby)
 
-### ◇ Independent AI research
+### ETHICA at snacc-it · software developer
 
-On my own time I follow papers, Medium write-ups and new tooling on RAG systems, machine learning models, agents and automation. I turn what I read into small experiments to see where a method helps and where it breaks down. My [AI engineering bootcamp repository](https://github.com/egehankilic/ai-engineering-bootcamp) collects the hands-on work.
+Private repo, TypeScript. ETHICA is a €5.79M CELTIC-NEXT research project on digital
+product passports, with Fraunhofer IML and FH Aachen among the partners. I built its
+Compliance Expert prototype: an LLM agent with four tools and BM25 search over 812 passages
+of EU law. Every quote is verified in deterministic code, and 21 tests pass.
 
-## Selected engineering work
+## Public code
 
-| Project | Inside the repository |
+| Project | What it shows |
 | --- | --- |
-| [DeepScholar](https://github.com/egehankilic/deepscholar) | A research assistant for academic PDFs. PostgreSQL and pgvector retrieve relevant passages, and a FastAPI backend returns answers with citations that readers can check. See the [screenshots](https://github.com/egehankilic/deepscholar/tree/main/docs/screenshots) and the [design write-up](https://medium.com/@egehankilic/the-hardest-part-of-ai-research-tools-isnt-generation-it-s-trust-14cf5f11e37e). |
-| [AI Engineering Bootcamp](https://github.com/egehankilic/ai-engineering-bootcamp) | Course notebooks and scripts on NLP pipelines, Transformers and Hugging Face, LangChain and OpenAI API integrations. |
-| [RFM Customer Segmentation](https://github.com/egehankilic/rfm-customer-segmentation) | A team project in Python that groups retail customers by how recently they bought, how often they return and how much they spend. Read the [report](https://github.com/egehankilic/rfm-customer-segmentation/blob/main/report.pdf) (German) or open the [notebook](https://github.com/egehankilic/rfm-customer-segmentation/blob/main/notebooks/analysis.ipynb). |
-| [JPL Mars Rover](https://github.com/egehankilic/jpl-mars-rover) | An interface for exploring rover imagery and mission data through NASA’s public APIs. |
-| [Bank Application](https://github.com/egehankilic/Bank_Application) | A JavaFX desktop application for accounts and transactions, with a Java domain model and JSON persistence. |
+| [DeepScholar](https://github.com/egehankilic/deepscholar) | Python, FastAPI and PostgreSQL with pgvector. Hybrid search, BM25 reranking and answers linked to their source passages. Runs locally with Ollama. |
+| [RFM Customer Segmentation](https://github.com/egehankilic/rfm-customer-segmentation) | Python, pandas and scikit-learn. 397,884 transactions, 4,338 customers, five K-means clusters. Team project. |
+| [Mars Rover (ROS 2)](https://github.com/egehankilic/jpl-mars-rover) | C code generated from an AutoFOCUS 3 model, ROS 2 nodes in C++, simulation in Gazebo. Team project. |
+| [Bank Application](https://github.com/egehankilic/Bank_Application) | Java and JavaFX with 33 JUnit tests. |
 
-[Browse all repositories](https://github.com/egehankilic?tab=repositories)
+## Tools
 
-## Technical focus
+Python, TypeScript, C++, Java and SQL. FastAPI, Next.js, PostgreSQL, Prisma and Docker.
+OpenAI API, Ollama, pgvector and scikit-learn. pytest, JUnit, GitHub Actions and AWS Lightsail.
 
-- **AI and retrieval:** OpenAI API, RAG pipelines, vector databases (pgvector), model fine-tuning and evaluation, plus Hugging Face Transformers and LangChain from my bootcamp projects.
-- **Languages:** Python, TypeScript, JavaScript, C++, Java and C.
-- **Backend and data:** FastAPI, PostgreSQL, Supabase, Prisma, pandas, NumPy, scikit-learn and PyTorch.
-- **Web and enterprise applications:** React, Next.js, Node.js, Vercel and ServiceNow.
-- **Delivery and tooling:** Git, GitHub Actions, Linux and JavaFX.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ccpp%2Cjava%2Creact%2Cnextjs%2Cfastapi%2Cpostgres%2Cpytorch%2Csklearn%2Cgit&perline=6&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ccpp%2Cjava%2Creact%2Cnextjs%2Cfastapi%2Cpostgres%2Cpytorch%2Csklearn%2Cgit&perline=6&theme=light">
-  <img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ccpp%2Cjava%2Creact%2Cnextjs%2Cfastapi%2Cpostgres%2Cpytorch%2Csklearn%2Cgit&perline=6" alt="Python, TypeScript, JavaScript, C++, Java, React, Next.js, FastAPI, PostgreSQL, PyTorch, scikit-learn and Git">
-</picture>
-
-## GitHub activity
-
-<p align="center">
-  <a href="https://github.com/egehankilic?tab=overview">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=egehankilic&theme=default&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=58a6ff&sideLabels=e6edf3&dates=9da7b3&timezone=Europe%2FBerlin&disable_animations=true&card_width=420">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=egehankilic&theme=default&background=ffffff&border=d0d7de&stroke=d0d7de&ring=1f6feb&fire=1f6feb&currStreakNum=24292f&sideNums=24292f&currStreakLabel=1f6feb&sideLabels=24292f&dates=57606a&timezone=Europe%2FBerlin&disable_animations=true&card_width=420">
-    <img src="https://streak-stats.demolab.com/?user=egehankilic&theme=default&background=ffffff&border=d0d7de&stroke=d0d7de&ring=1f6feb&fire=1f6feb&currStreakNum=24292f&sideNums=24292f&currStreakLabel=1f6feb&sideLabels=24292f&dates=57606a&timezone=Europe%2FBerlin&disable_animations=true&card_width=420" alt="Total GitHub contributions and contribution streaks for egehankilic" width="410">
-  </picture>
-  </a>
-  <a href="https://github.com/egehankilic?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=egehankilic&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=egehankilic&theme=default">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=egehankilic&theme=default" alt="Programming languages by repository count" width="410">
-  </picture>
-  </a>
-</p>
-
-## Languages
-
-I work in German, English and Turkish. My German (telc) and English (TRACE) C1 certificates are listed under [Credentials](#credentials).
-
-## Background
-
-I started studying computer science at **Özyeğin University** before transferring to **FH Aachen**, where I focus on autonomous systems and visual computing. I tutored students in C++ over two semesters and received an e-fellows.net scholarship, renewed in 2026.
-
-Before my current role, I developed trading strategies with **Aachen Investment Club**. I also co-founded **Upstreak Media** and ran **Hardstyle Wear**, working on the storefront, campaigns and customer acquisition.
-
-## Credentials
-
-| Issuer | Credential | Year |
-| --- | --- | --- |
-| Haufe Akademie | EU AI Act · AI and data protection · AI and information security · Handling AI tools | 2026 |
-| Apple | Apple Certified Swift Developer | 2025 |
-| Cisco Networking Academy | Linux Essentials | 2025 |
-| Michigan State University | Cameras, Exposure, and Photography | 2024 |
-| telc | German C1 | 2023 |
-| Özyeğin University | TRACE English C1 | 2021 |
-
-[Credentials on LinkedIn](https://www.linkedin.com/in/egehankilic/details/certifications/) · [Experience and project case studies](https://www.egehankilic.com/)
+I work in German, English and Turkish.
