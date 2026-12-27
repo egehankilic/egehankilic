@@ -27,6 +27,8 @@ cost controls and lead both. Closed beta.
   per-minute and daily limits on model calls
 - Runs on AWS Lightsail with no open web port: traffic comes in through a Cloudflare Tunnel,
   and the app verifies the signed Cloudflare Access token itself
+- We develop with coding agents: Claude Code runs Claude Sonnet 5.5 and Opus 5.5 through
+  AWS Bedrock
 
 [Case study](https://www.egehankilic.com/projects/koby)
 
@@ -52,7 +54,7 @@ Fraunhofer IML and FH Aachen among the partners. I own snacc-it's AI engineering
 ## Tools
 
 - **Languages:** Python, TypeScript, C++, Java, SQL
-- **AI & Retrieval:** OpenAI API, LLM agents, RAG, Ollama, pgvector, BM25, scikit-learn
-- **Backend, Cloud & Delivery:** FastAPI, Next.js, PostgreSQL, Prisma, Docker, AWS Lightsail, Cloudflare (Tunnel, Access), GitHub Actions, pytest, JUnit
+- **AI & Retrieval:** OpenAI API, AWS Bedrock, LLM agents, RAG, Ollama, pgvector, BM25, scikit-learn
+- **Backend, Cloud & Delivery:** FastAPI, Next.js, PostgreSQL, Prisma, Docker, AWS (Lightsail, Bedrock), Cloudflare (Tunnel, Access), GitHub Actions, pytest, JUnit
 
 Languages: German (C1 — telc C1 Hochschule), English (C1), Turkish (native).
