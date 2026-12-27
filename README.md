@@ -14,8 +14,7 @@ Private repo, TypeScript. An AI pipeline that reads a small business's public da
 returns at most three priorities, each tied to evidence. I architected the AI core and the
 cost controls and lead both.
 
-- 375 merged pull requests in 34 days (22 November to 25 December 2026), 193 of them under
-  my name, many written with coding agents
+- 375 merged PRs in 34 days (Nov 22 – Dec 25, 2026); 193 authored directly using agentic tools and autonomous workflows.
 - About 2,600 test cases in 240 files, and 7 GitHub Actions workflows. CI runs lint, type
   checks, tests, a build and a PostgreSQL 16 migration check
 - A merge bot I built that blocks secrets, `.env` files and destructive SQL, and holds pull
