@@ -3,7 +3,7 @@
 Software developer at [snacc-it](https://www.snacc-it.de) and co-founder & CTO of Koby.
 I build LLM agents and retrieval systems where deterministic code verifies what the model
 says, backed by automated tests and CI/CD quality gates. B.Sc. Computer Science at
-FH Aachen (GPA 1.3, e-fellows.net scholar).
+FH Aachen (GPA 1.3, e-fellows.net scholar, selected as AI Pioneer 2026).
 
 [Website](https://www.egehankilic.com) · [LinkedIn](https://www.linkedin.com/in/egehankilic/) · egehanantalya@gmail.com
 
